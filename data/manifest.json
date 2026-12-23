@@ -1,13 +1,14 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "2026-12-23.a1",
+  "dataVersion": "2026-12-23.a2",
   "categories": [
     "托业",
     "金特"
   ],
   "files": [
     "data/toeic-bubei-bb1.json",
-    "data/jinte-bubei-a1.json"
+    "data/jinte-bubei-a1.json",
+    "data/jinte-bubei-a2.json"
   ],
   "collections": [
     {
@@ -123,6 +124,47 @@
         "offer-verb",
         "offer-noun",
         "available-adj"
+      ]
+    },
+    {
+      "id": "jinte-bubei-a2",
+      "exam": "金特",
+      "source": "不背单词",
+      "batch": "A2",
+      "wordOrder": [
+        "according-prep",
+        "department-noun",
+        "conference-noun",
+        "purchase-verb",
+        "purchase-noun",
+        "provide-verb",
+        "review-verb",
+        "review-noun",
+        "client-noun",
+        "to-prep",
+        "contact-verb",
+        "contact-noun",
+        "include-verb",
+        "process-noun",
+        "process-verb",
+        "feature-noun",
+        "feature-verb",
+        "increase-verb",
+        "increase-noun",
+        "charge-verb",
+        "charge-noun",
+        "require-verb",
+        "supply-verb",
+        "supply-noun",
+        "delivery-noun",
+        "recently-adv",
+        "expect-verb",
+        "ship-verb",
+        "ship-noun",
+        "construction-noun",
+        "survey-noun",
+        "survey-verb",
+        "appointment-noun"
       ]
     }
   ]

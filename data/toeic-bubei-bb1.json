@@ -784,10 +784,12 @@
     "partOfSpeech": "noun",
     "level": "B1",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a2"
     ],
     "pronunciation": {
       "ipa": "dɪˈlɪv.ɚ.i",
@@ -812,6 +814,22 @@
           {
             "phrase": "delivery date",
             "meaningZh": "交货日期"
+          },
+          {
+            "phrase": "free delivery",
+            "meaningZh": "免费配送"
+          },
+          {
+            "phrase": "express delivery",
+            "meaningZh": "加急配送"
+          },
+          {
+            "phrase": "food delivery",
+            "meaningZh": "外卖配送"
+          },
+          {
+            "phrase": "cash on delivery",
+            "meaningZh": "货到付款"
           }
         ],
         "contexts": [
@@ -824,6 +842,10 @@
           {
             "word": "shipment",
             "noteZh": "shipment 可指装运过程或一批货物；delivery 更强调送到收件人处。"
+          },
+          {
+            "word": "shipping",
+            "noteZh": "shipping 常强调发运，delivery 常强调送到。free delivery 免配送费，cash on delivery 货到付款。"
           }
         ],
         "distractorSenseIds": [],
@@ -848,8 +870,40 @@
             "meaningZh": "清晰的表达方式"
           }
         ],
-        "contexts": [],
+        "contexts": [
+          {
+            "title": "practice your delivery",
+            "noteZh": "练习演讲时的语速、停顿和语气。内容是 what you say，delivery 是 how you say it。"
+          }
+        ],
         "confusables": [],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "delivery-noun-03",
+        "meaningZh": "分娩",
+        "definitionEn": "The process of giving birth to a baby.",
+        "definitionZh": "生下婴儿的过程。",
+        "senseHintEn": "Birth",
+        "examples": [
+          {
+            "en": "The hospital has a delivery room.",
+            "zh": "这家医院设有产房。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "vaginal delivery",
+            "meaningZh": "阴道分娩"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "labor",
+            "noteZh": "labor 指临产和产程，delivery 在这里指分娩。看场景，delivery room 是产房，delivery fee 是配送费。"
+          }
+        ],
         "distractorSenseIds": []
       }
     ],
@@ -3400,10 +3454,12 @@
     "partOfSpeech": "noun",
     "level": "B1",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a2"
     ],
     "pronunciation": {
       "ipa": "ˈfiː.tʃɚ",
@@ -3440,6 +3496,65 @@
           {
             "word": "benefit",
             "noteZh": "feature 是产品具备的特点；benefit 是这些特点给使用者带来的好处。"
+          },
+          {
+            "word": "future",
+            "noteZh": "形近。feature /ˈfiːtʃɚ/ 是特点，future /ˈfjuːtʃɚ/ 是未来。What features will future phones have? 未来的手机会有哪些功能？"
+          }
+        ],
+        "distractorSenseIds": [],
+        "senseHintEn": "Characteristic or function"
+      },
+      {
+        "senseId": "feature-noun-02",
+        "meaningZh": "特写，专题报道",
+        "definitionEn": "An in-depth article or broadcast about a subject.",
+        "definitionZh": "针对某一主题的深度文章或节目。",
+        "senseHintEn": "Media",
+        "examples": [
+          {
+            "en": "The magazine ran a feature on Osaka.",
+            "zh": "这本杂志刊登了一篇大阪专题。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "a feature on travel",
+            "meaningZh": "旅行专题"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "news report",
+            "noteZh": "news report 侧重报道发生了什么，feature 常展开背景与故事。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "feature-noun-03",
+        "meaningZh": "面部特征，五官之一",
+        "definitionEn": "A part of a person's face, such as the nose or eyes.",
+        "definitionZh": "面部的一个部位，如鼻子或眼睛。",
+        "senseHintEn": "Appearance",
+        "examples": [
+          {
+            "en": "Her smile is her most striking feature.",
+            "zh": "她的笑容是她最显眼的面部特征。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "facial features",
+            "meaningZh": "五官，面部特征"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "figure",
+            "noteZh": "figure 可以指身材或数字。feather /ˈfeðɚ/ 是羽毛。"
           }
         ],
         "distractorSenseIds": []
@@ -3454,10 +3569,12 @@
     "partOfSpeech": "verb",
     "level": "B2",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a2"
     ],
     "pronunciation": {
       "ipa": "ˈfiː.tʃɚ",
@@ -3493,7 +3610,7 @@
         "confusables": [
           {
             "word": "include",
-            "noteZh": "include 只说明包含；feature 常突出被包含内容的重要性或显著性。"
+            "noteZh": "include 表示包含，feature 强调把某人或某物作为亮点。"
           }
         ],
         "distractorSenseIds": []
@@ -3892,10 +4009,12 @@
     "partOfSpeech": "verb",
     "level": "B1",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a2"
     ],
     "pronunciation": {
       "ipa": "ɪnˈkluːd",
@@ -3931,7 +4050,11 @@
         "confusables": [
           {
             "word": "contain",
-            "noteZh": "contain 常指容器或事物内部含有；include 常强调作为整体中的部分。"
+            "noteZh": "include 常列出整体中的一部分，contain 常说内部有什么或含什么成分。"
+          },
+          {
+            "word": "exclude",
+            "noteZh": "反义。The fee includes lunch but excludes drinks. 费用含午餐，不含饮料。including lunch 是介词短语。"
           }
         ],
         "distractorSenseIds": []
@@ -4624,10 +4747,12 @@
     "partOfSpeech": "noun",
     "level": "B1",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a2"
     ],
     "pronunciation": {
       "ipa": "ˈklaɪ.ənt",
@@ -4663,7 +4788,7 @@
         "confusables": [
           {
             "word": "customer",
-            "noteZh": "customer 可泛指购买商品或服务的人；client 常用于专业或持续服务的客户。"
+            "noteZh": "近义。律师、咨询师的委托人常用 client。商店顾客常用 customer。有些场合两者都可以。"
           }
         ],
         "distractorSenseIds": []

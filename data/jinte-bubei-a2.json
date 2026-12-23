@@ -1,0 +1,1409 @@
+[
+  {
+    "id": "according-prep",
+    "word": "according",
+    "partOfSpeech": "preposition",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "əˈkɔːr.dɪŋ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "according-prep-01",
+        "meaningZh": "据……所说",
+        "definitionEn": "As stated by a particular source.",
+        "definitionZh": "根据某个来源提供的信息。",
+        "senseHintEn": "Source of information",
+        "examples": [
+          {
+            "en": "According to the survey, most students walk to class.",
+            "zh": "据调查，大多数学生步行上课。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "according to the report",
+            "meaningZh": "据报告"
+          }
+        ],
+        "contexts": [
+          {
+            "title": "词性怎么记？",
+            "noteZh": "词头按截图保留 according。卡片的 prep. 指整个 according to。According to the report 在句中作状语，作状语不代表 according 本身就是副词。"
+          }
+        ],
+        "confusables": [
+          {
+            "word": "accordingly",
+            "noteZh": "固定介词短语 according to 后接来源。accordingly 是副词，表示因此或相应地。表达自己的看法用 in my opinion。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "according-prep-02",
+        "meaningZh": "按，依照",
+        "definitionEn": "In a way that depends on a rule or condition.",
+        "definitionZh": "按照某项规则或条件。",
+        "senseHintEn": "Rule or condition",
+        "examples": [
+          {
+            "en": "Prices vary according to size.",
+            "zh": "价格随尺寸而异。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "according to plan",
+            "meaningZh": "按计划"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "in accordance with",
+            "noteZh": "正式文件中常用 in accordance with the rules 表示遵照规定。背词时把 according to 整体记，不单独拿 according 修饰名词。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "department-noun",
+    "word": "department",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "dɪˈpɑːrt.mənt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "department-noun-01",
+        "meaningZh": "部门，科，系",
+        "definitionEn": "A division of a company, university or government.",
+        "definitionZh": "公司、大学或政府的一个分支。",
+        "senseHintEn": "English department",
+        "examples": [
+          {
+            "en": "Please contact the sales department.",
+            "zh": "请联系销售部。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "English department",
+            "meaningZh": "英语系"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "apartment",
+            "noteZh": "形近。department 是工作或学习的部门，apartment 是住的公寓，appointment 才是预约。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "conference-noun",
+    "word": "conference",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈkɑːn.fɚ.əns",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "conference-noun-01",
+        "meaningZh": "会议，研讨会",
+        "definitionEn": "A formal event where people gather to discuss a subject.",
+        "definitionZh": "人们聚在一起讨论某一主题的正式活动。",
+        "senseHintEn": "attend a conference",
+        "examples": [
+          {
+            "en": "I met a client at the conference.",
+            "zh": "我在会议上遇到了一位客户。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "attend a conference",
+            "meaningZh": "参加会议"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "reference",
+            "noteZh": "形近。conference 是会议，reference 是参考资料或提及。meeting 也指普通的小型会议。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "purchase-verb",
+    "word": "purchase",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈpɝː.tʃəs",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "purchase-verb-01",
+        "meaningZh": "购买，采购",
+        "definitionEn": "To pay money to obtain something.",
+        "definitionZh": "花钱取得某物。",
+        "senseHintEn": "purchase tickets",
+        "examples": [
+          {
+            "en": "You can purchase tickets online.",
+            "zh": "可以在线购票。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "purchase tickets",
+            "meaningZh": "购票"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "buy",
+            "noteZh": "近义。buy 更日常，purchase 常见于购物页面、发票和正式通知。反向交易动作是 sell。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "purchase-noun",
+    "word": "purchase",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈpɝː.tʃəs",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "purchase-noun-01",
+        "meaningZh": "购买，所购物品",
+        "definitionEn": "The act of buying something or the item bought.",
+        "definitionZh": "购买行为或买下的物品。",
+        "senseHintEn": "proof of purchase",
+        "examples": [
+          {
+            "en": "Keep your receipt as proof of purchase.",
+            "zh": "留好收据作为购物凭证。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "proof of purchase",
+            "meaningZh": "购物凭证"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "purpose",
+            "noteZh": "形近。purchase 中间是 /tʃ/，purpose 目的是 /p/。phrase 短语只有一个音节 /freɪz/。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "provide-verb",
+    "word": "provide",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "prəˈvaɪd",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "provide-verb-01",
+        "meaningZh": "提供",
+        "definitionEn": "To give someone something they need.",
+        "definitionZh": "把所需的东西提供给某人。",
+        "senseHintEn": "Goods or services",
+        "examples": [
+          {
+            "en": "We provide guests with towels.",
+            "zh": "我们为客人提供毛巾。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "provide towels for guests",
+            "meaningZh": "为客人提供毛巾"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "offer",
+            "noteZh": "offer 强调主动提出，对方可以拒绝。provide 强调实际提供。provide 人 with 物，provide 物 for 人。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "provide-verb-02",
+        "meaningZh": "规定，明定",
+        "definitionEn": "To state a rule in a formal document.",
+        "definitionZh": "在正式文件中明确写出规则。",
+        "senseHintEn": "Formal rules",
+        "examples": [
+          {
+            "en": "The rules provide that all entries must be original.",
+            "zh": "规则规定所有参赛作品必须原创。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "provide that …",
+            "meaningZh": "规定……"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "provided that",
+            "noteZh": "The rules provide that … 的主语是规则。Provided that you agree, … 表示只要你同意……。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "review-verb",
+    "word": "review",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "rɪˈvjuː",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "review-verb-01",
+        "meaningZh": "复习，审阅",
+        "definitionEn": "To study something again or examine it carefully.",
+        "definitionZh": "再次学习或仔细检查某事物。",
+        "senseHintEn": "review a report",
+        "examples": [
+          {
+            "en": "Let's review the notes before class.",
+            "zh": "上课前我们复习一下笔记吧。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "review a report",
+            "meaningZh": "审阅报告"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "revise",
+            "noteZh": "review 可以只检查，revise a report 通常要动笔修改。英式英语里 revise 也可指备考复习。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "review-noun",
+    "word": "review",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "rɪˈvjuː",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "review-noun-01",
+        "meaningZh": "评价，评论",
+        "definitionEn": "An opinion about a product or performance, often in writing.",
+        "definitionZh": "对产品或演出的评价，常以文字呈现。",
+        "senseHintEn": "a customer review",
+        "examples": [
+          {
+            "en": "She left a review of the hotel.",
+            "zh": "她写了一条酒店评价。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "a customer review",
+            "meaningZh": "顾客评价"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "preview",
+            "noteZh": "preview 是提前看，review 可指体验后的评论。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "to-prep",
+    "word": "to",
+    "partOfSpeech": "preposition",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "tə, tuː",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "to-prep-01",
+        "meaningZh": "向，到，给",
+        "definitionEn": "A word marking a destination or a recipient.",
+        "definitionZh": "引出目的地或接收者的词。",
+        "senseHintEn": "send A to B",
+        "examples": [
+          {
+            "en": "Please send the file to me.",
+            "zh": "请把文件发给我。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "send A to B",
+            "meaningZh": "把 A 发给 B"
+          }
+        ],
+        "contexts": [
+          {
+            "title": "看 to 后面的形式",
+            "noteZh": "We plan to meet. 不定式标记后接动词原形。We look forward to meeting you. 介词后接名词或动名词。"
+          }
+        ],
+        "confusables": [
+          {
+            "word": "for",
+            "noteZh": "send it to me 是发给我。buy it for me 是为我买。另有不定式标记 to，如 plan to go。look forward to 里的 to 是介词，后接 meeting you。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "contact-verb",
+    "word": "contact",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈkɑːn.tækt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "contact-verb-01",
+        "meaningZh": "联系",
+        "definitionEn": "To communicate with someone by phone, email or another method.",
+        "definitionZh": "通过电话、邮件等方式与某人取得联系。",
+        "senseHintEn": "contact a client",
+        "examples": [
+          {
+            "en": "Please contact us by Friday.",
+            "zh": "请在周五前或当天联系我们。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "contact a client",
+            "meaningZh": "联系客户"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "get in touch with",
+            "noteZh": "动词 contact 直接接人，不能写 contact with us。换成 get in touch with us 才需要 with。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "contact-noun",
+    "word": "contact",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈkɑːn.tækt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "contact-noun-01",
+        "meaningZh": "联系，接触",
+        "definitionEn": "Communication or direct interaction between people.",
+        "definitionZh": "人与人之间的沟通或直接接触。",
+        "senseHintEn": "keep in contact with",
+        "examples": [
+          {
+            "en": "We stayed in contact after graduation.",
+            "zh": "毕业后我们保持联系。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "keep in contact with",
+            "meaningZh": "与……保持联系"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "contract",
+            "noteZh": "形近。contact 是联系，contract 多一个 r，是合同。contact a client 联系客户，sign a contract 签合同。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "process-noun",
+    "word": "process",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈprɑː.ses",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "process-noun-01",
+        "meaningZh": "过程，流程，工艺",
+        "definitionEn": "A series of steps that leads to a result.",
+        "definitionZh": "为取得某个结果而经历的一系列步骤。",
+        "senseHintEn": "the hiring process",
+        "examples": [
+          {
+            "en": "The application process takes two weeks.",
+            "zh": "申请流程需要两周。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "the hiring process",
+            "meaningZh": "招聘流程"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "progress",
+            "noteZh": "形近。process 看步骤，用 a process。progress 看进展，通常不可数，用 make progress。The process is slow, but we’re making progress."
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "process-verb",
+    "word": "process",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈprɑː.ses",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "process-verb-01",
+        "meaningZh": "处理，加工",
+        "definitionEn": "To handle a request or turn raw material into a usable form.",
+        "definitionZh": "办理请求或将原材料加工成可用的形式。",
+        "senseHintEn": "process an order",
+        "examples": [
+          {
+            "en": "We will process your refund today.",
+            "zh": "我们今天会处理你的退款。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "process an order",
+            "meaningZh": "处理订单"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "proceed",
+            "noteZh": "process the order 要接处理对象，proceed with the order 指继续推进订单。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "increase-verb",
+    "word": "increase",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ɪnˈkriːs",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "increase-verb-01",
+        "meaningZh": "增加，增长",
+        "definitionEn": "To become larger or make an amount larger.",
+        "definitionZh": "数量变大或使数量变大。",
+        "senseHintEn": "increase by 20%",
+        "examples": [
+          {
+            "en": "Sales may increase by 20%, from 100 to 120.",
+            "zh": "销量可能从 100 增至 120，增幅为 20%。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "increase by 20%",
+            "meaningZh": "增加了 20%"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "decrease",
+            "noteZh": "反义。increase ↑，decrease ↓。by 看变化量，to 看终点。100 到 120 是 increase by 20 或 increase to 120。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "increase-noun",
+    "word": "increase",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈɪn.kriːs",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "increase-noun-01",
+        "meaningZh": "增长，增幅",
+        "definitionEn": "A rise in size, number or value.",
+        "definitionZh": "规模、数量或数值的上升。",
+        "senseHintEn": "an increase in sales",
+        "examples": [
+          {
+            "en": "We saw a 10% increase in sales.",
+            "zh": "我们的销售额增长了 10%。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "an increase in sales",
+            "meaningZh": "销售额的增长"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "rise",
+            "noteZh": "名词重音在前，动词在后。Prices rise 和 Prices increase 都可以。商家主动提价可用 raise prices 或 increase prices。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "charge-verb",
+    "word": "charge",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "tʃɑːrdʒ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "charge-verb-01",
+        "meaningZh": "收费",
+        "definitionEn": "To ask someone to pay a particular price.",
+        "definitionZh": "要求某人支付一定的价钱。",
+        "senseHintEn": "charge someone for something",
+        "examples": [
+          {
+            "en": "They charge 500 yen for delivery.",
+            "zh": "他们收取 500 日元配送费。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "charge someone for something",
+            "meaningZh": "向某人收取某项费用"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "pay",
+            "noteZh": "同一笔钱，店家 charge，顾客 pay。charge a phone 则是给手机充电。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "charge-noun",
+    "word": "charge",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "tʃɑːrdʒ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "charge-noun-01",
+        "meaningZh": "费用",
+        "definitionEn": "An amount of money requested for a service.",
+        "definitionZh": "为一项服务收取的金额。",
+        "senseHintEn": "free of charge",
+        "examples": [
+          {
+            "en": "There is no extra charge for breakfast.",
+            "zh": "早餐无需额外付费。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "free of charge",
+            "meaningZh": "免费"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "fee",
+            "noteZh": "fee 常指特定服务的费用，如报名费。in charge of 则表示负责。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "require-verb",
+    "word": "require",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "rɪˈkwaɪr",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "require-verb-01",
+        "meaningZh": "需要，要求",
+        "definitionEn": "To need something or make it compulsory.",
+        "definitionZh": "需要某物或强制要求某事。",
+        "senseHintEn": "require someone to do something",
+        "examples": [
+          {
+            "en": "We require visitors to show ID.",
+            "zh": "我们要求访客出示证件。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "require someone to do something",
+            "meaningZh": "要求某人做某事"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "request",
+            "noteZh": "request 是提出请求，require 通常是必须满足的条件。expect 表示预期或期望。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "supply-verb",
+    "word": "supply",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "səˈplaɪ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "supply-verb-01",
+        "meaningZh": "供应，供给",
+        "definitionEn": "To give people the goods or materials they need, often regularly.",
+        "definitionZh": "为人们提供所需的货物或材料，通常有持续性。",
+        "senseHintEn": "supply eggs to the hotel",
+        "examples": [
+          {
+            "en": "Local farms supply the hotel with eggs.",
+            "zh": "当地农场向酒店供应鸡蛋。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "supply eggs to the hotel",
+            "meaningZh": "向酒店供应鸡蛋"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "provide",
+            "noteZh": "近义。supply 常搭物资，provide 也搭信息和服务。supply A to B，provide A for B。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "supply-noun",
+    "word": "supply",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "səˈplaɪ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "supply-noun-01",
+        "meaningZh": "供应量，储备",
+        "definitionEn": "An amount of something ready for use.",
+        "definitionZh": "可供使用的某物的数量。",
+        "senseHintEn": "supply and demand",
+        "examples": [
+          {
+            "en": "We have a limited supply of water.",
+            "zh": "我们的储备用水有限。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "supply and demand",
+            "meaningZh": "供需"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "demand",
+            "noteZh": "供给看卖方能提供多少，需求看买方愿意购买多少。复数 supplies 常指用品，如 office supplies。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "recently-adv",
+    "word": "recently",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈriː.sənt.li",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "recently-adv-01",
+        "meaningZh": "最近，不久前",
+        "definitionEn": "A short time ago or during the period just before now.",
+        "definitionZh": "不久前或截至目前的这段时间。",
+        "senseHintEn": "until recently",
+        "examples": [
+          {
+            "en": "I recently changed jobs.",
+            "zh": "我不久前换了工作。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "until recently",
+            "meaningZh": "直到最近"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "lately",
+            "noteZh": "recently 可以说某一次过去的事件。lately 更常说最近持续或反复的事，如 I’ve been busy lately."
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "expect-verb",
+    "word": "expect",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ɪkˈspekt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "expect-verb-01",
+        "meaningZh": "预料，期待",
+        "definitionEn": "To think something will probably happen.",
+        "definitionZh": "认为某事很可能发生。",
+        "senseHintEn": "expect someone to do something",
+        "examples": [
+          {
+            "en": "We expect the order to arrive tomorrow.",
+            "zh": "我们预计订单明天送达。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "expect someone to do something",
+            "meaningZh": "预期某人做某事"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "hope",
+            "noteZh": "expect 是觉得会发生，hope 是希望发生。I expect rain, but I hope it stays dry. 我估计会下雨，但希望天晴。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "ship-verb",
+    "word": "ship",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ʃɪp",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "ship-verb-01",
+        "meaningZh": "发货，运送",
+        "definitionEn": "To send goods to a customer by any means of transport.",
+        "definitionZh": "通过任意运输方式把货物发给顾客。",
+        "senseHintEn": "ship an order",
+        "examples": [
+          {
+            "en": "We ship orders within two days.",
+            "zh": "我们两天内发货。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "ship an order",
+            "meaningZh": "发出订单中的货物"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "deliver",
+            "noteZh": "shipped 已发货，delivered 已送达。ship 作动词也可以指陆运或空运。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "ship-noun",
+    "word": "ship",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ʃɪp",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "ship-noun-01",
+        "meaningZh": "大船，轮船",
+        "definitionEn": "A large vessel that travels on water.",
+        "definitionZh": "在水上航行的大型船只。",
+        "senseHintEn": "a cargo ship",
+        "examples": [
+          {
+            "en": "The ship left the port at noon.",
+            "zh": "轮船中午离港了。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "a cargo ship",
+            "meaningZh": "货轮"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "sheep",
+            "noteZh": "辨音。ship /ʃɪp/ 元音短且较松，sheep /ʃiːp/ 是羊，舌位更高。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "construction-noun",
+    "word": "construction",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "kənˈstrʌk.ʃən",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "construction-noun-01",
+        "meaningZh": "建造，施工",
+        "definitionEn": "The work of building something such as a house or bridge.",
+        "definitionZh": "建造房屋、桥梁等设施的工作。",
+        "senseHintEn": "under construction",
+        "examples": [
+          {
+            "en": "The bridge is under construction.",
+            "zh": "这座桥正在施工。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "under construction",
+            "meaningZh": "建设中"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "destruction",
+            "noteZh": "反义。construction 建起来，destruction 毁掉。动词分别是 construct 和 destroy。instruction 指示，contraction 收缩或缩约形式。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "survey-noun",
+    "word": "survey",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "ˈsɝː.veɪ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "survey-noun-01",
+        "meaningZh": "调查，概述",
+        "definitionEn": "A study that gathers answers from a group of people, or a broad overview.",
+        "definitionZh": "向一群人收集回答的研究，或对某个领域的概述。",
+        "senseHintEn": "conduct a survey",
+        "examples": [
+          {
+            "en": "We conducted a survey of 100 students.",
+            "zh": "我们调查了 100 名学生。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "conduct a survey",
+            "meaningZh": "开展调查"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "surgery",
+            "noteZh": "形近。sur 后看 v 和 g。The survey is about surgery. 这份调查是关于手术的。questionnaire 是调查用的问卷。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "survey-verb",
+    "word": "survey",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "sɚˈveɪ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "survey-verb-01",
+        "meaningZh": "调查，勘测",
+        "definitionEn": "To ask people questions or examine an area carefully.",
+        "definitionZh": "向人提问收集信息，或仔细勘察一片区域。",
+        "senseHintEn": "survey the land",
+        "examples": [
+          {
+            "en": "Engineers will survey the site tomorrow.",
+            "zh": "工程师明天会勘测现场。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "survey the land",
+            "meaningZh": "测量土地"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "inspect",
+            "noteZh": "survey 常看整体，inspect 侧重检查细节。名词常重读前面，动词常重读后面。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "appointment-noun",
+    "word": "appointment",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a2"
+    ],
+    "pronunciation": {
+      "ipa": "əˈpɔɪnt.mənt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "appointment-noun-01",
+        "meaningZh": "预约，约定",
+        "definitionEn": "An arrangement to meet someone at a particular time.",
+        "definitionZh": "约好在特定时间与人见面的安排。",
+        "senseHintEn": "Meeting",
+        "examples": [
+          {
+            "en": "I made an appointment with the dentist.",
+            "zh": "我约了牙医。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "make an appointment",
+            "meaningZh": "预约"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "adjustment",
+            "noteZh": "形近。看 point 和 just。make an appointment 约时间，make an adjustment 做调整。订餐位通常说 make a reservation。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "appointment-noun-02",
+        "meaningZh": "任命，职务",
+        "definitionEn": "The act of choosing someone for a position, or the position itself.",
+        "definitionZh": "选定某人担任职务的行为，也指该职务本身。",
+        "senseHintEn": "Job selection",
+        "examples": [
+          {
+            "en": "Her appointment as director surprised us.",
+            "zh": "她获任命为主管，让我们很意外。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "appointment as director",
+            "meaningZh": "获任命为主管"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "commitment",
+            "noteZh": "commitment 是承诺或投入。appoint 指任命，adjust 指调整。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A2 · 不背单词，词头来自学习清单，双语释义及例句为原创。",
+    "reviewStatus": "needs-check"
+  }
+]
