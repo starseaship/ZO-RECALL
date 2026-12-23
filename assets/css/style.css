@@ -98,3 +98,10 @@ body[data-page=study] .study-progress{margin:10px 0 12px}
   body[data-page=study] .rating-row{margin-top:12px}
   body[data-page=study] .study-controls{margin-top:12px}
 }
+
+/* Sound is next to the IPA, leaving the entire card width to the word. */
+#study-ipa .study-sound{display:inline-flex;vertical-align:middle;margin:0 4px;align-items:center}
+#study-ipa .icon-button{width:24px;height:24px;padding:3px;border-radius:50%;line-height:1;font-size:inherit}
+#study-ipa .icon-button svg{width:1em;height:1em;flex-shrink:0}
+body[data-page=study] #word-answer .word-title{display:block}
+body[data-page=study] #word-answer .word-title h2{width:100%;white-space:nowrap;overflow-wrap:anywhere}

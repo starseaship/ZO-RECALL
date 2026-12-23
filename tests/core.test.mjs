@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { validateCorpus, validateWord } from '../assets/js/schema.js';
-import { buildQuestion, createQuiz, flatten, similarDefinitions } from '../assets/js/quiz-engine.js';
+import { buildQuestion, createQuiz, flatten, similarDefinitions, studyQueue } from '../assets/js/quiz-engine.js';
 import { createProgressStore, parseProgress, mergeProgress, senseState, dayKey } from '../assets/js/progress.js';
 const words=JSON.parse(await readFile(new URL('../data/toeic-bubei-bb1.json',import.meta.url),'utf8'));
 const pool=flatten(words);
@@ -48,3 +48,14 @@ test('storage failures allow temporary learning and export; invalid import does 
   const warnings=[],store=createProgressStore(words,x=>warnings.push(x),{getItem:()=>null,setItem:()=>{throw new Error('quota');}});store.answer(words[0],words[0].senses[0],true);assert.equal(warnings.length,1);assert.ok(JSON.parse(store.export()).words[words[0].id]);const before=store.export();assert.throws(()=>store.import({schemaVersion:1},'replace'));assert.equal(store.export(),before);
 });
 test('date keys use Japan time across UTC midnight',()=>{assert.equal(dayKey(new Date('2026-11-03T16:00:00Z')),'2026-11-04');});
+
+test('study rounds shuffle, limit unique headwords, and preserve all senses in full mode',()=>{
+  const progress={words:{}};
+  const all=studyQueue(words,progress,{random:()=>0});
+  assert.equal(all.length,pool.length);
+  assert.notEqual(all[0].sense.senseId,pool[0].sense.senseId);
+  assert.deepEqual(new Set(all.map(x=>x.sense.senseId)),new Set(pool.map(x=>x.sense.senseId)));
+  for(const n of [10,15,20]){const result=studyQueue(words,progress,{count:String(n),random:()=>0.42});assert.equal(result.length,n);assert.equal(new Set(result.map(x=>x.word.word)).size,n);}
+  assert.equal(studyQueue(words.slice(0,1),progress,{count:'20'}).length,1);
+  assert.equal(studyQueue(words,progress,{count:'15',review:true}).length,15);
+});

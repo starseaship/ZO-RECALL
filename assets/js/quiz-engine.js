@@ -42,3 +42,19 @@ export function weightedOrder(items,progress,random=Math.random) {
   // Weighted sampling without replacement puts unfamiliar senses earlier without repeating a session score.
   return items.map(item => ({item,rank:-Math.log(Math.max(random(),Number.EPSILON))/weight(item)})).sort((a,b) => a.rank-b.rank).map(x => x.item);
 }
+
+// Randomize all cards; limited rounds sample distinct headwords and one random sense each.
+export function studyQueue(words,progress,{count='all',review=false,random=Math.random}={}) {
+  const flat=flatten(words);
+  const ordered=review?weightedOrder(flat,progress,random):shuffle(flat,random);
+  if(count==='all') {
+    if(!review)return ordered;
+    const repeats=flat.flatMap(x=>{const state=progress.words[x.word.id]?.senses[x.sense.senseId];return Array(state?.lastRating==='unknown'?2:state?.lastRating==='unsure'||state?.lastQuizCorrect===false?1:0).fill(x);});
+    return weightedOrder([...flat,...repeats],progress,random);
+  }
+  const limit=Number(count);
+  if(!Number.isInteger(limit)||limit<1)return ordered;
+  const unique=new Set(),selected=[];
+  for(const item of ordered){const key=item.word.word.toLowerCase();if(unique.has(key))continue;unique.add(key);selected.push(item);if(selected.length===limit)break;}
+  return selected;
+}
