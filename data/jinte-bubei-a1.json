@@ -498,5 +498,556 @@
     ],
     "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
     "reviewStatus": "needs-check"
+  },
+  {
+    "word": "material",
+    "id": "material-noun",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "məˈtɪr.i.əl",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "material-noun-01",
+        "meaningZh": "材料，原料",
+        "definitionEn": "A substance used to make something.",
+        "definitionZh": "用于制造物品的物质。",
+        "senseHintEn": "Substance",
+        "examples": [
+          {
+            "en": "Wood is a common building material.",
+            "zh": "木材是常见的建筑材料。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "raw materials",
+            "meaningZh": "原材料"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "ingredient",
+            "noteZh": "material 常指制作物品的材料，ingredient 常指食品配料或产品成分。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "material-noun-02",
+        "meaningZh": "资料，素材",
+        "definitionEn": "Information or resources used for a particular purpose.",
+        "definitionZh": "为某种用途收集的信息或资源。",
+        "senseHintEn": "Learning resources",
+        "examples": [
+          {
+            "en": "The teacher shared some reading material.",
+            "zh": "老师分享了一些阅读资料。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "course materials",
+            "meaningZh": "课程资料"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "equipment",
+            "noteZh": "materials 可指学习资料，equipment 指设备，通常不可数。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "production",
+    "id": "production-noun",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "prəˈdʌk.ʃən",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "production-noun-01",
+        "meaningZh": "生产，产量",
+        "definitionEn": "The activity of making goods or the amount made.",
+        "definitionZh": "制造商品的活动或制成的数量。",
+        "senseHintEn": "mass production",
+        "examples": [
+          {
+            "en": "The factory doubled production in June.",
+            "zh": "工厂六月的产量翻了一番。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "mass production",
+            "meaningZh": "大规模生产"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "product",
+            "noteZh": "production 看生产过程或产量，product 是产品，productivity 是生产效率。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "application",
+    "id": "application-noun",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˌæp.ləˈkeɪ.ʃən",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "application-noun-01",
+        "meaningZh": "申请，申请表",
+        "definitionEn": "A formal request for something such as a job or a place at a school.",
+        "definitionZh": "为获得工作或入学名额等提出的正式请求。",
+        "senseHintEn": "Formal request",
+        "examples": [
+          {
+            "en": "Please submit your application by Friday.",
+            "zh": "请最晚于周五提交申请。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "a job application",
+            "meaningZh": "求职申请"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "applicant",
+            "noteZh": "applicant 是申请人，application 是提交的申请。apply for a job，apply to a university。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "application-noun-02",
+        "meaningZh": "应用，运用",
+        "definitionEn": "A practical use of an idea or method.",
+        "definitionZh": "某个想法或方法的实际用途。",
+        "senseHintEn": "Practical use",
+        "examples": [
+          {
+            "en": "Can you give a practical application of this theory?",
+            "zh": "你能举一个这个理论的实际应用吗？"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "practical application",
+            "meaningZh": "实际应用"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "app",
+            "noteZh": "软件语境里 application 也可指应用程序，简称 app。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "additional",
+    "id": "additional-adj",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "əˈdɪʃ.ən.əl",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "additional-adj-01",
+        "meaningZh": "额外的，附加的",
+        "definitionEn": "Added to what is already there.",
+        "definitionZh": "在已有的基础上增加的。",
+        "senseHintEn": "at no additional cost",
+        "examples": [
+          {
+            "en": "Do you need additional information?",
+            "zh": "你还需要补充信息吗？"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "at no additional cost",
+            "meaningZh": "无需额外付费"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "additionally",
+            "noteZh": "additional 后接名词。additionally 是副词，意为此外。extra 更口语。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "budget",
+    "id": "budget-noun",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈbʌdʒ.ɪt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "budget-noun-01",
+        "meaningZh": "预算",
+        "definitionEn": "A plan for spending money or a limit on spending.",
+        "definitionZh": "花钱的计划或支出上限。",
+        "senseHintEn": "go over budget",
+        "examples": [
+          {
+            "en": "This trip is within my budget.",
+            "zh": "这次旅行在我的预算之内。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "go over budget",
+            "meaningZh": "超出预算"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "expense",
+            "noteZh": "budget 是计划花多少，expenses 是实际或预计的各项开销。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "budget",
+    "id": "budget-verb",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈbʌdʒ.ɪt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "budget-verb-01",
+        "meaningZh": "做预算，预留",
+        "definitionEn": "To plan how much money or time to spend.",
+        "definitionZh": "计划投入多少金钱或时间。",
+        "senseHintEn": "budget for travel",
+        "examples": [
+          {
+            "en": "I budget 30 minutes for review each day.",
+            "zh": "我每天留出半小时复习。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "budget for travel",
+            "meaningZh": "为旅行预留预算"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "spend",
+            "noteZh": "budget 是提前规划，spend 是实际花费。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "create",
+    "id": "create-verb",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "kriˈeɪt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "create-verb-01",
+        "meaningZh": "创造，创建",
+        "definitionEn": "To make something new or cause it to exist.",
+        "definitionZh": "做出新东西或使其出现。",
+        "senseHintEn": "create an account",
+        "examples": [
+          {
+            "en": "Let's create a folder for class notes.",
+            "zh": "我们建一个文件夹放课堂笔记吧。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "create an account",
+            "meaningZh": "创建账户"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "produce",
+            "noteZh": "create 常强调从无到有，produce 也常用于批量生产。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "submit",
+    "id": "submit-verb",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "səbˈmɪt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "submit-verb-01",
+        "meaningZh": "提交，递交",
+        "definitionEn": "To send something for someone to consider or check.",
+        "definitionZh": "把材料交给他人考虑或审核。",
+        "senseHintEn": "submit an application",
+        "examples": [
+          {
+            "en": "Please submit the report online.",
+            "zh": "请在线提交报告。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "submit an application",
+            "meaningZh": "递交申请"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "admit",
+            "noteZh": "submit 是交上去，admit 可指承认或准许进入。过去式 submitted，动名词 submitting。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "policy",
+    "id": "policy-noun",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈpɑː.lə.si",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "policy-noun-01",
+        "meaningZh": "政策，方针，原则",
+        "definitionEn": "A rule or plan that guides decisions.",
+        "definitionZh": "指导决策的规则或计划。",
+        "senseHintEn": "Guiding rule",
+        "examples": [
+          {
+            "en": "The store has a new return policy.",
+            "zh": "商店有了新的退货规定。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "company policy",
+            "meaningZh": "公司规定"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "politics",
+            "noteZh": "policy 是具体方针，复数 policies。politics 是政治活动或权力关系。politics 不是 policy 的复数。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "policy-noun-02",
+        "meaningZh": "保险单",
+        "definitionEn": "A document stating what an insurance company agrees to cover.",
+        "definitionZh": "列明保险公司承保范围的文件。",
+        "senseHintEn": "Insurance document",
+        "examples": [
+          {
+            "en": "I checked my travel insurance policy.",
+            "zh": "我查了旅行保险单。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "insurance policy",
+            "meaningZh": "保单"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "premium",
+            "noteZh": "policy 是保单，premium 是保费。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "word": "contract",
+    "id": "contract-noun",
+    "partOfSpeech": "noun",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈkɑːn.trækt",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "contract-noun-01",
+        "meaningZh": "合同，合约",
+        "definitionEn": "A formal agreement between two or more parties.",
+        "definitionZh": "双方或多方之间的正式协议。",
+        "senseHintEn": "sign a contract",
+        "examples": [
+          {
+            "en": "Please sign the contract by Friday.",
+            "zh": "请最晚于周五签署合同。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "sign a contract",
+            "meaningZh": "签合同"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "contrast",
+            "noteZh": "contract 结尾是 -act，指合同。contrast 结尾是 -ast，指对比。contact 少一个 r，指联系。Contact the client before signing the contract. 签约前联系客户。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，释义和例句为原创。",
+    "reviewStatus": "needs-check"
   }
 ]

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "2026-12-23.a2",
+  "dataVersion": "2026-12-23.a1.2",
   "categories": [
     "托业",
     "金特"
@@ -123,7 +123,22 @@
         "employee-noun",
         "offer-verb",
         "offer-noun",
-        "available-adj"
+        "available-adj",
+        "appointment-noun",
+        "survey-noun",
+        "survey-verb",
+        "material-noun",
+        "construction-noun",
+        "production-noun",
+        "application-noun",
+        "additional-adj",
+        "budget-noun",
+        "budget-verb",
+        "create-verb",
+        "submit-verb",
+        "recommend-verb",
+        "policy-noun",
+        "contract-noun"
       ]
     },
     {

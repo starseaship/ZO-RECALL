@@ -6,11 +6,11 @@ import {validateManifest,validateCollectionLinks} from '../assets/js/schema.js';
 const manifest=JSON.parse(await readFile(new URL('../data/manifest.json',import.meta.url),'utf8'));
 const allWords=(await Promise.all(manifest.files.map(async path=>JSON.parse(await readFile(new URL('../'+path,import.meta.url),'utf8'))))).flat();
 const words=allWords.filter(w=>matchesCollection(w,manifest,{collection:'toeic-bubei-bb1'}));
-test('金特 A1 has ten headwords in list order, including shared entries',()=>{
+test('金特 A1 has 23 headwords in list order, including shared entries',()=>{
   const group=selectedCollections(manifest,{exam:'金特',source:'不背单词',batch:'A1'})[0];
   const entries=allWords.filter(w=>matchesCollection(w,manifest,{collection:group.id}));
   assert.deepEqual(new Set(group.wordOrder),new Set(entries.map(w=>w.id)));
-  assert.deepEqual([...new Set(group.wordOrder.map(id=>entries.find(w=>w.id===id).word))],["stock","anyway","following","refer","complimentary","estate","likely","employee","offer","available"]);
+  assert.deepEqual([...new Set(group.wordOrder.map(id=>entries.find(w=>w.id===id).word))],["stock","anyway","following","refer","complimentary","estate","likely","employee","offer","available","appointment","survey","material","construction","production","application","additional","budget","create","submit","recommend","policy","contract"]);
 });
 test('exam, source and batch form a distinct hierarchy, independent of CEFR',()=>{
   assert.deepEqual(validateManifest(manifest),[]);
