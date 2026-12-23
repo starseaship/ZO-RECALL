@@ -21,7 +21,6 @@ export async function loadData() {
   for (const w of unique) for (const s of w.senses) s.distractorSenseIds = (s.distractorSenseIds ?? []).filter(id => {
     const ok = availableIds.has(id) && !w.senses.some(own => own.senseId === id); if (!ok) warnings.push(`忽略无效干扰项 ${id}`); return ok;
   });
-  const drafts = new URLSearchParams(location.search).get('drafts') === '1';
-  const words = unique.filter(w => drafts || w.reviewStatus === 'reviewed');
-  return {manifest, words, allWords:unique, drafts, warnings, pending:unique.filter(w => w.reviewStatus !== 'reviewed').length};
+  // Review status is retained as editorial metadata, not used to restrict study.
+  return {manifest, words:unique, allWords:unique, warnings};
 }

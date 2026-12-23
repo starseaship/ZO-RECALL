@@ -1,11 +1,12 @@
-import { boot, $, html, link, empty, soundButton, wordDetails, filterWords, scopeOptions, collectionControls, bindCollections, query, ipaLabel } from './shared.js?v=20261104.5';
+import { boot, $, html, link, empty, soundButton, wordDetails, filterWords, scopeOptions, collectionControls, bindCollections, query, ipaLabel } from './shared.js?v=20261223.1';
 import { flatten, weightedOrder } from './quiz-engine.js';
 const ctx=await boot('study');
 if(ctx) {
-  $('#app').innerHTML=`<section class="page-heading"><h1>背单词</h1></section><form id="study-filters" class="inline-filters"><label class="field">范围<select name="scope">${scopeOptions(query.get('scope')??'all')}</select></label>${collectionControls(ctx)}<label class="check-label"><input type="checkbox" id="reverse" ${query.get('reverse')==='1'?'checked':''}> 看释义背词</label><button class="text-button" type="button" id="reset-range" ${query.has('word')?'':'hidden'}>显示全部词</button></form><div id="study-content"></div>`;
+  $('#app').innerHTML=`<details class="study-settings"><summary><h1>背单词</h1><span id="study-selection"></span><span class="settings-label">筛选</span></summary><form id="study-filters" class="inline-filters"><label class="field">范围<select name="scope">${scopeOptions(query.get('scope')??'all')}</select></label>${collectionControls(ctx)}<label class="check-label"><input type="checkbox" id="reverse" ${query.get('reverse')==='1'?'checked':''}> 看释义背词</label><button class="text-button" type="button" id="reset-range" ${query.has('word')?'':'hidden'}>显示全部词</button></form></details><div id="study-content"></div>`;
   bindCollections($('#study-filters'),ctx);
+  const refreshSelection=()=>{const form=$('#study-filters');const selected=['exam','source','batch','scope'].map(name=>form.elements[name]?.selectedOptions?.[0]?.textContent).filter(Boolean);if($('#reverse').checked)selected.push('释义背词');$('#study-selection').textContent=selected.join(' · ');};
   let queue=[],index=0,wordId=query.get('word'),revealed=false;
-  const build=()=>{const values=Object.fromEntries(new FormData($('#study-filters')));let words=filterWords(ctx,values);if(wordId)words=words.filter(w=>w.id===wordId);const flat=flatten(words);const review=['review','wrong'].includes(values.scope);const repeats=review?flat.flatMap(x=>{const p=ctx.store.value.words[x.word.id]?.senses[x.sense.senseId];return Array(p?.lastRating==='unknown'?2:p?.lastRating==='unsure'||p?.lastQuizCorrect===false?1:0).fill(x);}):[];queue=review?weightedOrder([...flat,...repeats],ctx.store.value):flat;index=0;render(true);};
+  const build=()=>{refreshSelection();const values=Object.fromEntries(new FormData($('#study-filters')));let words=filterWords(ctx,values);if(wordId)words=words.filter(w=>w.id===wordId);const flat=flatten(words);const review=['review','wrong'].includes(values.scope);const repeats=review?flat.flatMap(x=>{const p=ctx.store.value.words[x.word.id]?.senses[x.sense.senseId];return Array(p?.lastRating==='unknown'?2:p?.lastRating==='unsure'||p?.lastQuizCorrect===false?1:0).fill(x);}):[];queue=review?weightedOrder([...flat,...repeats],ctx.store.value):flat;index=0;render(true);};
   const render=(seen=false)=>{
     if(!queue.length){$('#study-content').innerHTML=empty('当前范围没有可学习词条。',ctx);return;}
     const {word:w,sense:s}=queue[index], reverse=$('#reverse').checked, favorite=ctx.store.value.words[w.id]?.favorite;
@@ -18,5 +19,5 @@ if(ctx) {
     $('#previous').onclick=()=>{index--;render(true);};
     $('#next').onclick=()=>{if(index<queue.length-1){index++;render(true);}else{$('#study-content').innerHTML=`<div class="session-result"><div class="result-symbol">✓</div><h2>本轮完成</h2><p>${queue.length} 个义项</p><div class="button-row"><a class="button primary" href="${link('quiz.html',Object.fromEntries(new FormData($('#study-filters'))))}">开始四选一</a><a class="button" href="${link('review.html')}">去复习</a><button class="text-button" id="restart">再学一轮</button></div></div>`;$('#restart').onclick=build;}};
   };
-  $('#study-filters').onchange=e=>{if(e.target.id==='reverse')render(true);else build();};$('#study-filters').onsubmit=e=>e.preventDefault();$('#reset-range').onclick=()=>{wordId=null;$('#reset-range').hidden=true;build();};build();
+  $('#study-filters').onchange=e=>{if(e.target.id==='reverse'){refreshSelection();render(true);}else build();};$('#study-filters').onsubmit=e=>e.preventDefault();$('#reset-range').onclick=()=>{wordId=null;$('#reset-range').hidden=true;build();};build();
 }

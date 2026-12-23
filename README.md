@@ -5,7 +5,7 @@
 ## 使用
 
 - GitHub Pages：`https://starseaship.github.io/ZO-RECALL/`
-- 当前词库：`https://starseaship.github.io/ZO-RECALL/?drafts=1`
+- 当前词库：`https://starseaship.github.io/ZO-RECALL/`
 - 页面：总览、背单词、英文释义四选一、复习、词库。
 
 ## 当前词库
@@ -16,7 +16,7 @@
 
 词库、来源、分组是独立三级字段。首页提供分组入口；词库、背词和四选一支持联动筛选。一个词条可以属于多个分组，内容和进度仍只保存一份。
 
-整理稿标记为 `needs-check`；当前入口包含 `?drafts=1`，可直接学习待核查内容。已核查模式只加载 `reviewed`，请勿把机器整理等同于已完成人工校对。首批音标已参考 Cambridge 核对美式发音，来源记录在 `pronunciation`。CEFR 等级为项目估计，与 BB1 编号无关。
+整理稿标记为 `needs-check`，仅供词库维护使用；学习页面默认加载所有通过结构校验的词条，不再区分已核查模式。请勿把机器整理等同于已完成人工校对。首批音标已参考 Cambridge 核对美式发音，来源记录在 `pronunciation`。CEFR 等级为项目估计，与 BB1 编号无关。
 
 所有英文释义均有完整中文翻译，每条例句均有中文。新增词条规则与完整示例见 [WORD_FORMAT.md](WORD_FORMAT.md)。
 
@@ -26,7 +26,7 @@
 python3 -m http.server 8000
 ```
 
-打开 `http://localhost:8000/?drafts=1`。不能用 `file://` 直接打开，JSON 需要 HTTP fetch。
+打开 `http://localhost:8000/`。不能用 `file://` 直接打开，JSON 需要 HTTP fetch。
 
 需要 Node.js 22+ 运行检查，无 npm 依赖：
 

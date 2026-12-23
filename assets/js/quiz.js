@@ -1,4 +1,4 @@
-import { boot, $, html, link, empty, soundButton, wordDetails, filterWords, scopeOptions, collectionControls, bindCollections, query, ipaLabel } from './shared.js?v=20261104.5';
+import { boot, $, html, link, empty, soundButton, wordDetails, filterWords, scopeOptions, collectionControls, bindCollections, query, ipaLabel } from './shared.js?v=20261223.1';
 import { flatten, createQuiz, weightedOrder } from './quiz-engine.js';
 const ctx=await boot('quiz');
 if(ctx) {
