@@ -9,10 +9,10 @@ test('runtime skips invalid records and includes all valid study words',async()=
     console.warn=()=>{};
     const good=structuredClone(original[0]);good.reviewStatus='reviewed';
     const broken=structuredClone(original[1]);broken.senses[0].definitionEn='';
-    globalThis.fetch=async path=>({ok:true,json:async()=>path==='data/manifest.json'?{schemaVersion:2,dataVersion:'test',categories:['托业'],files:['data/toeic-bubei-bb1.json']}:[good,broken,original[2]]});
+    globalThis.fetch=async path=>({ok:true,json:async()=>path==='data/manifest.json'?{schemaVersion:2,dataVersion:'test',categories:['托业','金特'],files:['data/toeic-bubei-bb1.json']}:[good,broken,original[2]]});
     globalThis.location={search:''};const regular=await loadData();assert.equal(regular.words.length,2);assert.ok(regular.warnings.some(w=>w.includes('跳过无效词条')));
     globalThis.location={search:'?drafts=1'};assert.deepEqual((await loadData()).words,regular.words);
-    globalThis.fetch=async path=>path==='data/manifest.json'?{ok:true,json:async()=>({schemaVersion:2,dataVersion:'test',categories:['托业'],files:['data/toeic-bubei-bb1.json']})}:{ok:false,status:500};
+    globalThis.fetch=async path=>path==='data/manifest.json'?{ok:true,json:async()=>({schemaVersion:2,dataVersion:'test',categories:['托业','金特'],files:['data/toeic-bubei-bb1.json']})}:{ok:false,status:500};
     await assert.rejects(()=>loadData(),/读取失败/);
   } finally {globalThis.fetch=priorFetch;globalThis.location=priorLocation;console.warn=priorWarn;}
 });

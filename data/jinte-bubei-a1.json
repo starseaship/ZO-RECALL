@@ -1,0 +1,502 @@
+[
+  {
+    "id": "anyway-adv",
+    "word": "anyway",
+    "partOfSpeech": "adverb",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈen.i.weɪ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "anyway-adv-01",
+        "senseHintEn": "go anyway",
+        "meaningZh": "尽管如此，还是",
+        "definitionEn": "Despite what has just been said.",
+        "definitionZh": "尽管有刚才提到的情况，仍然如此。",
+        "examples": [
+          {
+            "en": "It was raining, but I went anyway.",
+            "zh": "当时在下雨，但我还是去了。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "go anyway",
+            "meaningZh": "还是去"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "any way",
+            "noteZh": "anyway 是副词，也可用来转回话题。any way 分开写表示任何方法，如 Is there any way to fix it?"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "following-adj",
+    "word": "following",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈfɑː.loʊ.ɪŋ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "following-adj-01",
+        "senseHintEn": "the following day",
+        "meaningZh": "接下来的，下列的",
+        "definitionEn": "Coming next in time or in a list.",
+        "definitionZh": "在时间或列表顺序上紧接着的。",
+        "examples": [
+          {
+            "en": "Please answer the following questions.",
+            "zh": "请回答下列问题。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "the following day",
+            "meaningZh": "第二天"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "next",
+            "noteZh": "the following day 通常相对于前文的某一天。next Monday 通常相对于说话时的日期。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "following-prep",
+    "word": "following",
+    "partOfSpeech": "preposition",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈfɑː.loʊ.ɪŋ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "following-prep-01",
+        "senseHintEn": "following the meeting",
+        "meaningZh": "在……之后",
+        "definitionEn": "After a particular event or period of time.",
+        "definitionZh": "在某件事或某段时间之后。",
+        "examples": [
+          {
+            "en": "The store reopened following repairs.",
+            "zh": "维修后商店重新开业了。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "following the meeting",
+            "meaningZh": "会议之后"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "after",
+            "noteZh": "作介词时接名词，语气比 after 正式。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "refer-verb",
+    "word": "refer",
+    "partOfSpeech": "verb",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "rɪˈfɝː",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "refer-verb-01",
+        "senseHintEn": "refer to a manual",
+        "meaningZh": "查阅，参考",
+        "definitionEn": "To look at a source to find information.",
+        "definitionZh": "为获取信息而查阅资料。",
+        "examples": [
+          {
+            "en": "Please refer to page ten for details.",
+            "zh": "详情请参阅第十页。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "refer to a manual",
+            "meaningZh": "查阅手册"
+          }
+        ],
+        "contexts": [
+          {
+            "title": "会议与推论",
+            "noteZh": "在 conference（会议）前查 reference（参考资料），根据证据作出 inference（推论），再带着 confidence（信心）发言。动词分别是 confer（商议）、refer to（查阅）、infer（推断）。"
+          },
+          {
+            "title": "发音辨析 · phrase / freeze / fries",
+            "noteZh": "三个词都以 /fr/ 开头、/z/ 结尾。中间依次读字母 A、E、I。phrase /freɪz/ 短语，freeze /friːz/ 冻住，fries /fraɪz/ 薯条。purchase 有两个音节。"
+          }
+        ],
+        "confusables": [
+          {
+            "word": "reference",
+            "noteZh": "refer to 是动词短语，reference 是名词。for future reference 表示留作日后参考。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "refer-verb-02",
+        "senseHintEn": "refer to A as B",
+        "meaningZh": "提到，指的是",
+        "definitionEn": "To mention someone or indicate what a word means.",
+        "definitionZh": "提及某人或指出一个词的含义。",
+        "examples": [
+          {
+            "en": "Who does “she” refer to here?",
+            "zh": "这里的 she 指谁？"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "refer to A as B",
+            "meaningZh": "把 A 称为 B"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "confer",
+            "noteZh": "refer to 表示提到或指代，confer with 表示与某人商议。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "likely-adj",
+    "word": "likely",
+    "partOfSpeech": "adjective",
+    "level": "B1",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈlaɪ.kli",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "likely-adj-01",
+        "senseHintEn": "be likely to do",
+        "meaningZh": "很可能的",
+        "definitionEn": "Expected to happen or probably true.",
+        "definitionZh": "预计会发生的或很可能属实的。",
+        "examples": [
+          {
+            "en": "The train is likely to be late.",
+            "zh": "这趟列车很可能晚点。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "be likely to do",
+            "meaningZh": "很可能做某事"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "probably",
+            "noteZh": "可说 It is likely to rain 或 It will probably rain。likely 也能作副词，如 It will likely rain."
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "employee-noun",
+    "word": "employee",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ɪmˈplɔɪ.iː",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "employee-noun-01",
+        "senseHintEn": "a full-time employee",
+        "meaningZh": "雇员，员工",
+        "definitionEn": "A person paid to work for a business or another person.",
+        "definitionZh": "受企业或个人雇用并领取报酬的人。",
+        "examples": [
+          {
+            "en": "Each new employee gets a staff ID.",
+            "zh": "每位新员工都会领到一张工作证。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "a full-time employee",
+            "meaningZh": "全职员工"
+          }
+        ],
+        "contexts": [
+          {
+            "title": "词尾 -er / -ee",
+            "noteZh": "The employer pays the employee. 雇主给雇员发工资。联想 interviewer / interviewee（面试官／被面试者）、trainer / trainee（培训师／受训者）、payer / payee（付款人／收款人）。"
+          },
+          {
+            "title": "工作地点与住所",
+            "noteZh": "An employee works in a department and lives in an apartment. 部门 de，公寓 a（アパート）。compartment 是隔间，departure 是出发。"
+          }
+        ],
+        "confusables": [
+          {
+            "word": "employer",
+            "noteZh": "雇人的一方是 employer，受雇的是 employee。记住词尾 ee，两个打工人一起 emo。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "offer-verb",
+    "word": "offer",
+    "partOfSpeech": "verb",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈɑː.fɚ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "offer-verb-01",
+        "senseHintEn": "offer to help",
+        "meaningZh": "主动提出，提供",
+        "definitionEn": "To ask if someone would like something or if you can help them.",
+        "definitionZh": "主动询问对方是否想要某物或需要帮助。",
+        "examples": [
+          {
+            "en": "Did they offer you a seat?",
+            "zh": "他们主动给你让座了吗？"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "offer to help",
+            "meaningZh": "主动提出帮忙"
+          }
+        ],
+        "contexts": [
+          {
+            "title": "provide 的另一种意思",
+            "noteZh": "The contract provides that rent is due on the first of each month. 合同规定每月一日应付房租。provision 可指供应或条款。"
+          }
+        ],
+        "confusables": [
+          {
+            "word": "provide",
+            "noteZh": "offer 强调主动提出，对方可以拒绝。provide 强调实际供应。offer sb sth，provide sb with sth。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "offer-noun",
+    "word": "offer",
+    "partOfSpeech": "noun",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "ˈɑː.fɚ",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "offer-noun-01",
+        "senseHintEn": "make an offer",
+        "meaningZh": "提议，录用邀请，报价",
+        "definitionEn": "A proposal that someone can accept or refuse.",
+        "definitionZh": "对方可以接受或拒绝的提议。",
+        "examples": [
+          {
+            "en": "She accepted the job offer.",
+            "zh": "她接受了录用邀请。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "make an offer",
+            "meaningZh": "提出报价"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "discount",
+            "noteZh": "special offer 是特别优惠，discount 特指价格折扣。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  },
+  {
+    "id": "available-adj",
+    "word": "available",
+    "partOfSpeech": "adjective",
+    "level": "A2",
+    "categories": [
+      "金特"
+    ],
+    "collectionIds": [
+      "jinte-bubei-a1"
+    ],
+    "pronunciation": {
+      "ipa": "əˈveɪ.lə.bəl",
+      "accent": "en-US"
+    },
+    "senses": [
+      {
+        "senseId": "available-adj-01",
+        "senseHintEn": "available online",
+        "meaningZh": "可获得的，可使用的",
+        "definitionEn": "Ready for someone to buy, use or get.",
+        "definitionZh": "可供购买、使用或取得的。",
+        "examples": [
+          {
+            "en": "Tickets are available online.",
+            "zh": "网上可以买票。"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "available online",
+            "meaningZh": "可在线获取"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "in stock",
+            "noteZh": "in stock 指有现货。available 还可形容房间、服务或时间。"
+          }
+        ],
+        "distractorSenseIds": []
+      },
+      {
+        "senseId": "available-adj-02",
+        "senseHintEn": "available for a call",
+        "meaningZh": "有空的",
+        "definitionEn": "Free to meet or talk to someone.",
+        "definitionZh": "有时间与人见面或交谈的。",
+        "examples": [
+          {
+            "en": "Are you available this Friday?",
+            "zh": "这周五你有空吗？"
+          }
+        ],
+        "collocations": [
+          {
+            "phrase": "available for a call",
+            "meaningZh": "有空通话"
+          }
+        ],
+        "contexts": [],
+        "confusables": [
+          {
+            "word": "free",
+            "noteZh": "Are you free? 也能问有没有空。free breakfast 表示免费早餐，breakfast is available 只说明有早餐供应。"
+          }
+        ],
+        "distractorSenseIds": []
+      }
+    ],
+    "sourceNote": "金特 A1 · 不背单词，词头来自学习清单，释义与例句为原创。",
+    "reviewStatus": "needs-check"
+  }
+]

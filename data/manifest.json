@@ -1,11 +1,13 @@
 {
   "schemaVersion": 2,
-  "dataVersion": "2026-11-04.4",
+  "dataVersion": "2026-12-23.a1",
   "categories": [
-    "托业"
+    "托业",
+    "金特"
   ],
   "files": [
-    "data/toeic-bubei-bb1.json"
+    "data/toeic-bubei-bb1.json",
+    "data/jinte-bubei-a1.json"
   ],
   "collections": [
     {
@@ -100,6 +102,27 @@
         "lawsuit-noun",
         "reminder-noun",
         "deserve-verb"
+      ]
+    },
+    {
+      "id": "jinte-bubei-a1",
+      "exam": "金特",
+      "source": "不背单词",
+      "batch": "A1",
+      "wordOrder": [
+        "stock-noun",
+        "stock-verb",
+        "anyway-adv",
+        "following-adj",
+        "following-prep",
+        "refer-verb",
+        "complimentary-adj",
+        "estate-noun",
+        "likely-adj",
+        "employee-noun",
+        "offer-verb",
+        "offer-noun",
+        "available-adj"
       ]
     }
   ]

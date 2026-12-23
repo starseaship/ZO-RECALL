@@ -113,10 +113,12 @@
     "partOfSpeech": "adjective",
     "level": "B2",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a1"
     ],
     "pronunciation": {
       "ipa": "ˌkɑːm.pləˈmen.t̬ɚ.i",
@@ -251,10 +253,12 @@
     "partOfSpeech": "noun",
     "level": "B2",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a1"
     ],
     "pronunciation": {
       "ipa": "ɪˈsteɪt",
@@ -285,6 +289,10 @@
           {
             "title": "房地产",
             "noteZh": "用于土地、房产和地产公司的业务。"
+          },
+          {
+            "title": "real estate",
+            "noteZh": "real estate 是房地产。an estate 也可以指一处庄园。"
           }
         ],
         "confusables": [
@@ -316,7 +324,20 @@
           }
         ],
         "contexts": [],
-        "confusables": [],
+        "confusables": [
+          {
+            "word": "inheritance",
+            "noteZh": "遗产，继承所得。estate 看逝者留下的全部财产，inheritance 看某人继承的那份。"
+          },
+          {
+            "word": "legacy",
+            "noteZh": "留下的影响，遗赠。可以是好的或坏的影响，如 the legacy of slavery。也可指遗赠的财物。"
+          },
+          {
+            "word": "heritage",
+            "noteZh": "文化遗产，传统。heritage 强调代代传承，legacy 强调留下的影响。"
+          }
+        ],
         "distractorSenseIds": []
       }
     ],
@@ -329,10 +350,12 @@
     "partOfSpeech": "noun",
     "level": "B2",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a1"
     ],
     "pronunciation": {
       "ipa": "stɑːk",
@@ -363,6 +386,10 @@
           {
             "title": "零售与仓储",
             "noteZh": "用于查询货物是否充足或可立即供应。"
+          },
+          {
+            "title": "购物词辨析 · purchase / purpose / pursue",
+            "noteZh": "先问 Is it in stock?（有现货吗？）再决定买不买。The purpose of my purchase is to pursue happiness. 我购物的目的是追求快乐。purchase 中间是 /tʃ/，purpose 是 /p/，pursue 重音在后。"
           }
         ],
         "confusables": [
@@ -407,10 +434,12 @@
     "partOfSpeech": "verb",
     "level": "B2",
     "categories": [
-      "托业"
+      "托业",
+      "金特"
     ],
     "collectionIds": [
-      "toeic-bubei-bb1"
+      "toeic-bubei-bb1",
+      "jinte-bubei-a1"
     ],
     "pronunciation": {
       "ipa": "stɑːk",
