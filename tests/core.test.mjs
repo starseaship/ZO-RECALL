@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import { validateCorpus, validateWord } from '../assets/js/schema.js';
-import { buildQuestion, createQuiz, flatten, similarDefinitions, studyQueue } from '../assets/js/quiz-engine.js';
+import { buildQuestion, createQuiz, flatten, similarDefinitions, studyQueue, answerLabel } from '../assets/js/quiz-engine.js';
 import { createProgressStore, parseProgress, mergeProgress, senseState, dayKey } from '../assets/js/progress.js';
 const words=JSON.parse(await readFile(new URL('../data/toeic-bubei-bb1.json',import.meta.url),'utf8'));
 const pool=flatten(words);
@@ -58,4 +58,20 @@ test('study rounds shuffle, limit unique headwords, and preserve all senses in f
   for(const n of [10,15,20]){const result=studyQueue(words,progress,{count:String(n),random:()=>0.42});assert.equal(result.length,n);assert.equal(new Set(result.map(x=>x.word.word)).size,n);}
   assert.equal(studyQueue(words.slice(0,1),progress,{count:'20'}).length,1);
   assert.equal(studyQueue(words,progress,{count:'15',review:true}).length,15);
+});
+
+
+test('listening rounds select unique headwords and avoid duplicate visible definitions or identical IPA',()=>{
+  const clean=text=>String(text).normalize('NFKC').toLowerCase().replace(/[\p{P}\p{Z}\s]/gu,'');
+  for(const mode of ['listen-zh','listen-en']){
+    const {questions}=createQuiz(pool,pool,'easy',20,()=>.42,false,mode);
+    assert.equal(questions.length,20);
+    assert.equal(new Set(questions.map(q=>q.target.word.word)).size,20);
+    for(const q of questions){assert.equal(new Set(q.options.map(o=>clean(answerLabel(o,mode)))).size,4);assert.equal(q.options.filter(o=>o.sense.senseId===q.target.sense.senseId).length,1);}
+  }
+  const a=structuredClone(pool[0]),b=structuredClone(pool.find(x=>x.word.word!==a.word.word));
+  b.word.pronunciation=structuredClone(a.word.pronunciation);
+  const other=pool.filter(x=>![a.word.word,b.word.word].includes(x.word.word));
+  const q=buildQuestion(a,[a,b,...other],'easy',()=>.42,'listen-zh');
+  assert.ok(q);assert.ok(q.options.every(o=>o.word.word!==b.word.word));
 });

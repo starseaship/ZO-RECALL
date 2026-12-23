@@ -8,33 +8,45 @@ export function similarDefinitions(a,b) {
   return common > 0 && common/Math.min(x.size || 1,y.size || 1) >= .7;
 }
 export const flatten = words => words.flatMap(word => word.senses.map(sense => ({word,sense})));
-function conflicts(a,b) {
+export const answerLabel = (item,mode='text') => mode==='listen-zh' ? (item.sense.meaningZh ?? item.sense.definitionZh) : item.sense.definitionEn;
+const compactLabel = value=>String(value??'').normalize('NFKC').toLowerCase().replace(/[\p{P}\p{Z}\s]/gu,'');
+const ipaKey = item=>String(item.word.pronunciation?.ipa??'').replace(/[\/\sˈˌ.]/g,'');
+function conflicts(a,b,mode='text') {
+  if(mode.startsWith('listen')) {
+    if(compactLabel(answerLabel(a,mode))===compactLabel(answerLabel(b,mode)))return true;
+    const x=ipaKey(a),y=ipaKey(b);if(x&&x===y)return true;
+  }
   if (a.word.id === b.word.id || normalize(a.word.word) === normalize(b.word.word)) return true;
   const names = x => new Set(x.word.senses.flatMap(s => s.confusables ?? []).map(c => normalize(c.word)));
   if (names(a).has(normalize(b.word.word)) || names(b).has(normalize(a.word.word))) return true;
   if (a.sense.equivalenceGroup && a.sense.equivalenceGroup === b.sense.equivalenceGroup) return true;
   return similarDefinitions(a.sense.definitionEn,b.sense.definitionEn);
 }
-function eligible(a,b,difficulty) {
-  if (conflicts(a,b)) return false;
+function eligible(a,b,difficulty,mode) {
+  if (conflicts(a,b,mode)) return false;
   if (difficulty === 'easy') return a.word.partOfSpeech !== b.word.partOfSpeech || Math.abs(LEVELS.indexOf(a.word.level)-LEVELS.indexOf(b.word.level)) >= 2;
   if (a.word.partOfSpeech !== b.word.partOfSpeech) return false;
   if (difficulty === 'hard') return a.word.level && b.word.level && Math.abs(LEVELS.indexOf(a.word.level)-LEVELS.indexOf(b.word.level)) <= 1;
   return true;
 }
-export function buildQuestion(target,pool,difficulty='easy',random=Math.random) {
+export function buildQuestion(target,pool,difficulty='easy',random=Math.random,mode='text') {
   const curated = new Set(target.sense.distractorSenseIds ?? []);
-  const candidates = shuffle(pool.filter(c => eligible(target,c,difficulty)),random).sort((a,b) => Number(curated.has(b.sense.senseId))-Number(curated.has(a.sense.senseId)));
+  const candidates = shuffle(pool.filter(c => eligible(target,c,difficulty,mode)),random).sort((a,b) => Number(curated.has(b.sense.senseId))-Number(curated.has(a.sense.senseId)));
   // Find a mutually compatible triple; a greedy pick can miss an existing valid combination.
   for (let i=0;i<candidates.length;i++) for (let j=i+1;j<candidates.length;j++) {
-    if (conflicts(candidates[i],candidates[j])) continue;
-    for (let k=j+1;k<candidates.length;k++) if (!conflicts(candidates[i],candidates[k]) && !conflicts(candidates[j],candidates[k])) return {target,options:shuffle([target,candidates[i],candidates[j],candidates[k]],random)};
+    if (conflicts(candidates[i],candidates[j],mode)) continue;
+    for (let k=j+1;k<candidates.length;k++) if (!conflicts(candidates[i],candidates[k],mode) && !conflicts(candidates[j],candidates[k],mode)) return {target,options:shuffle([target,candidates[i],candidates[j],candidates[k]],random)};
   }
   return null;
 }
-export function createQuiz(targets,pool,difficulty,limit=10,random=Math.random,preserveOrder=false) {
-  const skipped = [], questions = [];
-  for (const target of (preserveOrder?targets:shuffle(targets,random))) { const q = buildQuestion(target,pool,difficulty,random); if (q) questions.push(q); else skipped.push(target.word.word); }
+export function createQuiz(targets,pool,difficulty,limit=10,random=Math.random,preserveOrder=false,mode='text') {
+  const skipped = [], questions = [], used = new Set();
+  for (const target of (preserveOrder?targets:shuffle(targets,random))) {
+    const key=normalize(target.word.word);
+    if(mode.startsWith('listen')&&used.has(key))continue;
+    const q=buildQuestion(target,pool,difficulty,random,mode);
+    if(q){questions.push(q);used.add(key);}else skipped.push(target.word.word);
+  }
   return {questions:questions.slice(0,limit),skipped:[...new Set(skipped)]};
 }
 export function weightedOrder(items,progress,random=Math.random) {
